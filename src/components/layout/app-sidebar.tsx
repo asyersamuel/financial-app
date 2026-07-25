@@ -14,7 +14,7 @@ const sidebarItems = [
   },
   {
     label: "Transactions",
-    href: "/dashboard/transactions",
+    href: "/dashboard/transaction",
     icon: <BanknoteIcon />,
   },
 ];
